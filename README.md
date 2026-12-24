@@ -71,7 +71,3 @@ http://localhost:8081
 
 The REST API endpoints were tested using **Postman** to verify the CRUD operations and HTTP responses.
 
-
-**Ameni Rattouli**
-
-GitHub: [Ameni-Rattouli](https://github.com/Ameni-Rattouli)
